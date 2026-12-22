@@ -1,0 +1,92 @@
+# Asset Provenance
+
+Every non-code asset must be listed here with its author, source and license.
+Default license for original contributions: CC-BY-SA 4.0.
+
+| Path | Author | Source | License |
+| --- | --- | --- | --- |
+| `game/assets/sky/kloppenheim_02_4k.hdr` | Greg Zaal | [Poly Haven: Kloppenheim 02](https://polyhaven.com/a/kloppenheim_02) | CC0 1.0 |
+| `game/assets/textures/ground112/` | ambientCG | [Ground112](https://ambientcg.com/a/Ground112) | CC0 1.0 |
+| `game/assets/textures/grass004/` | ambientCG | [Grass004](https://ambientcg.com/a/Grass004) | CC0 1.0 |
+| `game/assets/textures/ground037/` | ambientCG | [Ground037](https://ambientcg.com/a/Ground037) | CC0 1.0 |
+| `game/assets/textures/concrete034/` | ambientCG | [Concrete034](https://ambientcg.com/a/Concrete034) | CC0 1.0 |
+| `game/assets/textures/rust009/` | ambientCG | [Rust009](https://ambientcg.com/a/Rust009) | CC0 1.0 |
+| `game/assets/textures/gravel043/` | ambientCG | [Gravel043](https://ambientcg.com/a/Gravel043) | CC0 1.0 |
+| `game/assets/textures/diamondplate008c/` | ambientCG | [DiamondPlate008C](https://ambientcg.com/a/DiamondPlate008C) | CC0 1.0 |
+| `game/assets/textures/planks023a/` | ambientCG | [Planks023A](https://ambientcg.com/a/Planks023A) | CC0 1.0 |
+| `game/assets/textures/muddytracks/` (`tread.jpg` aside) | Poly Haven | [Muddy Tracks](https://polyhaven.com/a/muddy_tracks) | CC0 1.0 |
+| `game/assets/textures/muddytracks/tread.jpg` | Poly Haven | [Aerial Mud 1](https://polyhaven.com/a/aerial_mud_1) | CC0 1.0 |
+| `game/assets/textures/numbers/digits.png` | Drawn from Noto Sans Condensed Black (The Noto Project Authors) | [Noto Fonts](https://github.com/notofonts/latin-greek-cyrillic) | Font: SIL OFL 1.1; image: CC-BY-SA 4.0 |
+| `game/assets/textures/asphalt031/` | ambientCG | [Asphalt031](https://ambientcg.com/a/Asphalt031) | CC0 1.0 |
+
+Each texture set was repacked from the source's colour, OpenGL normal,
+ambient occlusion, roughness and displacement maps into `albedo.jpg`,
+`normal.jpg` and `orh.jpg` (R = AO, G = roughness, B = height), at 2K for the
+ground layers and 1K for the rest. Large binaries are stored with Git LFS.
+
+## Sounds
+
+Everything in `game/assets/audio/` (crashes, tyres, scrapes, glass, crowd,
+horn) was cut, levelled and looped by `scripts/build-sounds.py` from these
+Freesound recordings, using the site's high-quality Ogg previews. The licence
+was checked on each sound's page on 2026-12-22.
+
+| Recording | Author | License |
+| --- | --- | --- |
+| [Crowd Cheer](https://freesound.org/s/397434/) | FoolBoyMedia | CC0 1.0 |
+| [crowd roar.WAV](https://freesound.org/s/449915/) | jonsept | CC0 1.0 |
+| [R08-54-Large Crowd Cheering at Event.wav](https://freesound.org/s/480765/) | craigsmith | CC0 1.0 |
+| [Generic Exterior Walla](https://freesound.org/s/634880/) | brunoboselli | CC0 1.0 |
+| [Crowd.Yay.Applause.25ppl.Short.wav](https://freesound.org/s/139972/) | jessepash | CC0 1.0 |
+| [Short Crowd Cheer.flac](https://freesound.org/s/182571/) | qubodup | CC0 1.0 |
+| [Crowd shock.wav](https://freesound.org/s/324898/) | deleted_user_2104797 | CC0 1.0 |
+| [Crowd gasp.wav](https://freesound.org/s/635110/) | RadioCounseling | CC0 1.0 |
+| [Car Crash](https://freesound.org/s/237375/) | squareal | CC0 1.0 |
+| [Car Crash (with Glass)](https://freesound.org/s/592388/) | magnuswaker | CC0 1.0 |
+| [Crash.wav](https://freesound.org/s/420356/) | CogFireStudios | CC0 1.0 |
+| [crash](https://freesound.org/s/545692/) | Feed_ | CC0 1.0 |
+| [car crash long 1](https://freesound.org/s/807437/) | Logicogonist | CC0 1.0 |
+| [Metallic_Slamming_Heavy_Many.wav](https://freesound.org/s/340598/) | mickyman5000 | CC0 1.0 |
+| [Loud Bang Crashing Metal Chunk Dropped in Metal Dumpster](https://freesound.org/s/859154/) | qubodup | CC0 1.0 |
+| [Big falling debris (crash)](https://freesound.org/s/703247/) | xkeril | CC0 1.0 |
+| [Fall debris (crash)](https://freesound.org/s/703248/) | xkeril | CC0 1.0 |
+| [Heavy metal clatter.wav](https://freesound.org/s/626811/) | EntoClash | CC0 1.0 |
+| [Metal Sheet Hit](https://freesound.org/s/262516/) | Stereo Surgeon | CC0 1.0 |
+| [Steel_Sheet_Banging.wav](https://freesound.org/s/340495/) | mickyman5000 | CC0 1.0 |
+| [Hard metal impact](https://freesound.org/s/488589/) | ronnyver | CC0 1.0 |
+| [metal thud](https://freesound.org/s/263620/) | zaneclampett | CC0 1.0 |
+| [door metal big heavy close kinda slam thud echo offmic.wav](https://freesound.org/s/406197/) | kyles | CC0 1.0 |
+| [metal-thud.wav](https://freesound.org/s/638613/) | CaptainYulef | CC0 1.0 |
+| [Kicking_Dumpster.wav](https://freesound.org/s/344592/) | kmyers1316 | CC0 1.0 |
+| [Car_hood-Slam-hollow-metallic.aif](https://freesound.org/s/86236/) | nmscher | CC0 1.0 |
+| [metal heavy drag concrete oil drum.wav](https://freesound.org/s/452647/) | kyles | CC0 1.0 |
+| [Sheet metal shake and drag.wav](https://freesound.org/s/62332/) | bsumusictech | CC0 1.0 |
+| [Tires on Gravel Road 2](https://freesound.org/s/251662/) | OBXJohn | CC0 1.0 |
+| [auto car or van stop brake skid gravel short.flac](https://freesound.org/s/637161/) | kyles | CC0 1.0 |
+| [Gravel.ogg](https://freesound.org/s/536760/) | egomassive | CC0 1.0 |
+| [Bricks/Stones/Rocks/Gravel Falling](https://freesound.org/s/567249/) | iwanPlays | CC0 1.0 |
+| [BROKEN CAR WINDOW.wav](https://freesound.org/s/587928/) | thecommondanger | CC0 1.0 |
+| [window breaking](https://freesound.org/s/613879/) | RangoAnimations | CC0 1.0 |
+| [Glass Shattering and Falling](https://freesound.org/s/336425/) | 221Beimesche | CC0 1.0 |
+| [Industrial Air Horn](https://freesound.org/s/131930/) | mcpable | CC0 1.0 |
+| [AE0090 Volvo 740 GLE handbrake turn 01.flac](https://freesound.org/s/76804/) | audible-edge | CC0 1.0 |
+| [CansFalling_Impacts_13](https://freesound.org/s/874532/) | BenParamoreAudio | CC0 1.0 |
+
+## Generated content
+
+`game/assets/signs/signs.png` (made-up sponsors) is painted by
+`scripts/build-signs.py`; CC-BY-SA 4.0 like other original art. Lettering is
+set in the URW base35 fonts, which aren't shipped.
+
+Everything else is generated at runtime by GPL-3.0 code in this repository:
+
+| What | Generated by |
+| --- | --- |
+| Car bodies, cabins, bumpers, grilles, lamps, trim, numbers | `game/scripts/vehicle/car_body_builder.gd`, `car_shape.gd`, `car_parts.gd` |
+| Night fair (towers, catch fence, grandstand, crowd, parked cars, booths, Ferris wheel, tyres) | `game/scripts/track/fair_dressing.gd` |
+| Berms, clods, sign placement, start gantry, hay bales | `game/scripts/track/track_details.gd` |
+| Track, walls, infield geometry; tyre-wear map | `game/scripts/track/oval_track.gd`, `game/scripts/track/track_wear.gd` |
+| Surface, car paint and tyre shaders | `game/shaders/` |
+| Dust, sparks, smoke puffs, chain-link fence pattern | `game/scripts/vehicle/car_effects.gd`, `game/scripts/track/fair_dressing.gd` |
+| Engine sounds (synthesized live) | `native/core/src/audio/engine_synth.cpp` |
+| Font | Godot's built-in default font (MIT, part of the engine) |
